@@ -72,10 +72,6 @@ wf-msg screen-freeze/unfreeze
 wf-msg screen-freeze/status
 ```
 
-## Status
-
-**Experimental** - Currently has a known issue where mouse input stops working when the plugin loads. See [NOTES.md](NOTES.md) for debugging status.
-
 ## How It Works
 
 The plugin uses Wayfire's post-render hooks to intercept the final frame before it's sent to the display:
