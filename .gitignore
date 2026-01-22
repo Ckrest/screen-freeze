@@ -1,0 +1,15 @@
+# Build directory
+build/
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# Compiled files
+*.o
+*.so

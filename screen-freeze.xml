@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<wayfire>
+    <plugin name="screen-freeze">
+        <_short>Screen Freeze</_short>
+        <_long>
+            Instantly freeze the screen by capturing the current frame at compositor level.
+            Used for seamless shutdown/logout animations.
+
+            IPC Methods:
+            - screen-freeze/freeze: Capture and display frozen frame
+            - screen-freeze/unfreeze: Resume live rendering
+            - screen-freeze/black: Show solid black screen
+            - screen-freeze/status: Get current state
+        </_long>
+        <category>Effects</category>
+    </plugin>
+</wayfire>
