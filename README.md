@@ -15,6 +15,8 @@ A Wayfire compositor plugin that instantly freezes the screen display. Captures 
 - wlroots 0.19+
 - meson build system
 
+**Note:** If Wayfire is installed in a non-standard location, set `PKG_CONFIG_PATH` to point to your installation's pkgconfig directory.
+
 ## Building
 
 ```bash

@@ -1,0 +1,19 @@
+# screen-freeze - build-required trait configuration
+
+system: meson
+command: PKG_CONFIG_PATH=$HOME/.local/wayfire/lib/x86_64-linux-gnu/pkgconfig meson
+  setup build && cd build && ninja
+install: cd build && ninja install
+
+dependencies:
+  - meson
+  - ninja-build
+  - libwayfire-dev
+  - libwlroots-dev
+  - libwf-config-dev
+  - libgles3-mesa-dev
+  - libglm-dev
+
+installed_paths:
+  - ~/.local/wayfire/lib/x86_64-linux-gnu/wayfire/libscreen-freeze.so
+  - ~/.local/wayfire/share/wayfire/metadata/screen-freeze.xml

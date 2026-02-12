@@ -1,0 +1,12 @@
+# screen-freeze
+name: screen-freeze
+description: Wayfire plugin for instantly freezing the screen display for shutdown
+  animations
+state: ready
+traits:
+- build-required
+- published
+tags:
+- Wayfire
+- Wayland
+- C++
